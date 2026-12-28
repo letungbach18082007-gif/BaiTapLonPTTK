@@ -1,83 +1,22 @@
 # BaiTapLonPTTK
 Bai tap nhom 
-ĐỒ ÁN NHÓM 6
+## Thành viên và vai trò
 
-1. Thông tin đề tài
+| STT | Họ và tên | MSSV | Mã vai trò | Vai trò |
+|:---:|-----------|------|:----------:|---------|
+| 1 | Lê Minh Đức | 25A1001D0082 | KT | Kiến trúc sư trưởng |
+| 2 | Lê Tùng Bách | 25A1001D0041 | YC | Phân tích yêu cầu |
+| 3 | Đặng An Phú | 25A1001D0289 | CN | Phân tích chức năng |
+| 4 | Vũ Chí Kiên | 25A1001D0202 | DL | Kỹ sư dữ liệu |
+| 5 | Nguyễn Quang Dũng | 25A1001D0095 | BM | Bảo mật - giao diện - kiểm thử |
+| 6 | Vũ Nhật  | 25A1001D0320 | TL | Thư ký AI log và ADR |
 
-Tên đề tài: 
+## Cấu trúc kho Git
 
-Môn học: Phân tích thiết kế hệ thống
-
-Nhóm: 
-
-Giảng viên: Trịnh Thị Xuân
-
-2. Danh sách thành viên
-
-STT
-
-Họ và tên
-
-Vai trò
-
-1
-
-Lê Minh Đức
-
-Kiến trúc sư trưởng (KT)
-
-2
-
-Lê Tùng Bách
-
-Phân tích yêu cầu (YC)
-
-3
-
-Đặng An Phú
-
-Phân tích chức năng (CN)
-
-4
-
-Vũ Chí Kiên
-
-Kỹ sư dữ liệu (DL)
-
-5
-
-Nguyễn Quang Dũng
-
-Bảo mật - Giao diện - Kiểm thử (BM)
-
-6
-
-Vũ Nhật Tân
-
-Thư ký AI Log và ADR (TL)
-
-3. Mục tiêu dự án
-
-[Mô tả mục tiêu của đề tài]
-
-4. Cấu trúc dự án
-
-docs: Tài liệu
-
-diagrams: Sơ đồ
-
-adr: Quyết định kiến trúc
-
-aialog: Nhật ký sử dụng AI
-
-db: Cơ sở dữ liệu
-
-test: Kiểm thử
-
-defense: Bảo vệ đề tài
-
-5. Công cụ sử dụng
-
-GitHub
-
-[Các công cụ khác]
+- `/docs`: Tài liệu, phiếu đề tài, báo cáo
+- `/diagrams`: Sơ đồ thiết kế, biểu đồ
+- `/adr`: Architecture Decision Records (ghi chép quyết định kiến trúc)
+- `/ailog`: Nhật ký sử dụng AI (`ai-log.md`)
+- `/db`: Thiết kế và script cơ sở dữ liệu
+- `/test`: Tài liệu và mã kiểm thử
+- `/defense`: Slide và tài liệu bảo vệ
