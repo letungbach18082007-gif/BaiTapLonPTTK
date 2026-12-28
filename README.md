@@ -1,4 +1,4 @@
-# BaiTapLonPTTK
+# Nhom5 PTTK
 Bai tap nhom 
 ## Thành viên và vai trò
 
